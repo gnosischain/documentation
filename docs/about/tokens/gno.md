@@ -32,7 +32,7 @@ GNO
 ```
 
 ```jsx title="Icon"
-https://www.gnosis.io/docs/img/tokens/gno.png
+https://docs.gnosis.io/img/tokens/gno.png
 ```
 <a href={require('@site/static/img/tokens/gno.png').default}><img src={require('@site/static/img/tokens/gno.png').default} style={{width: '100px', height: '100px', display: 'inline'}} /></a>
 
@@ -60,7 +60,7 @@ GNO
 ```
 
 ```jsx title="Icon"
-https://www.gnosis.io/docs/img/tokens/gno.png
+https://docs.gnosis.io/img/tokens/gno.png
 ```
 <a href={require('@site/static/img/tokens/gno.png').default}><img src={require('@site/static/img/tokens/gno.png').default} style={{width: '100px', height: '100px', display: 'inline'}} /></a>
 
@@ -89,7 +89,7 @@ GNO
 ```
 
 ```jsx title="Icon"
-https://www.gnosis.io/docs/img/tokens/gno.png
+https://docs.gnosis.io/img/tokens/gno.png
 ```
 
 </TabItem>

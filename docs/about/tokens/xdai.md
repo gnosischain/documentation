@@ -47,7 +47,7 @@ xDAI
 ```
 
 ```jsx title="Icon"
-https://www.gnosis.io/docs/img/tokens/xdai.png
+https://docs.gnosis.io/img/tokens/xdai.png
 ```
 <a href={require('@site/static/img/tokens/xdai.png').default}><img src={require('@site/static/img/tokens/xdai.png').default} style={{width: '100px', height: '100px', display: 'inline'}} /></a>
 
@@ -67,7 +67,7 @@ Chiado xDai
 ```
 
 ```jsx title="Icon"
-https://www.gnosis.io/docs/img/tokens/chiado-xdai.png
+https://docs.gnosis.io/img/tokens/chiado-xdai.png
 ```
 <a href={require('@site/static/img/tokens/chiado-xdai.png').default}><img src={require('@site/static/img/tokens/chiado-xdai.png').default} style={{width: '100px', height: '100px', display: 'inline'}} /></a>
 
