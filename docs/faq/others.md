@@ -12,7 +12,7 @@
 
 3. I’m totally new to this project and I’m trying to feel myself around. Where should I start learning?
 
-   You can jump to all relevant links on our landing page at https://www.gnosis.io/. Alternatively, you can check our documentation [https://www.gnosis.io/docs/](/). Also, feel free to take a look at the governance forum to see what is being discussed around the community regarding improvement proposals https://forum.gnosis.io/.
+   You can jump to all relevant links on our landing page at https://www.gnosis.io/. Alternatively, you can check our documentation [https://docs.gnosis.io/](/). Also, feel free to take a look at the governance forum to see what is being discussed around the community regarding improvement proposals https://forum.gnosis.io/.
 
 4. What is Gnosis Faucet?
 
@@ -28,7 +28,7 @@
 
 7. How can I add Gnosis Chain to Metamask?
 
-   You can follow the instructions on this page: [https://www.gnosis.io/docs/tools/wallets/metamask/](/tools/wallets/metamask/)
+   You can follow the instructions on this page: [https://docs.gnosis.io/tools/wallets/metamask/](/tools/wallets/metamask/)
 
    Or alternatively, you can go to https://chainlist.org/ search for Gnosis Chain to get Gnosis Chain added automatically to your Metamask.
 
@@ -103,13 +103,12 @@
 
     ‼️UPDATE: The Gnosis Ecosystem Fund was discontinued. Projects can now directly apply for funding through the GnosisDAO. For non commercial/public goods : https://bit.ly/gnosis-grants
 
-21. What is d14n.info?
+21. What was d14n.info?
 
     :::note
-    The site is deprecated.
+    d14n.info and gnosismetrics.com have been retired. Network metrics now live on [Gnosis Analytics](https://metrics.gnosischain.com/).
     :::
-    [d14n.info](https://www.d14n.info/) is a real-time dashboard that measures decentralization of the Gnosis Chain and Ethereum networks. We use the Nakamoto Coefficient as the primary quantitative measure across multiple dimensions of the network.
-    You may also check out [Gnosis Metrics](https://www.gnosismetrics.com/#overview)
+    d14n.info was a real-time dashboard that measured the decentralization of the Gnosis Chain and Ethereum networks, using the Nakamoto Coefficient as the primary quantitative measure across multiple dimensions of the network.
 
 ## Bridging
 

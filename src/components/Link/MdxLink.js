@@ -4,7 +4,7 @@ import MDXComponents from '@theme-original/MDXComponents';
 const OriginalA = MDXComponents.a;
 
 // The docs site itself. Links to these hosts are "internal" and get no icon.
-const INTERNAL_HOSTS = ['docs.gnosischain.com'];
+const INTERNAL_HOSTS = ['docs.gnosis.io'];
 
 function isExternal(href) {
   if (!href || typeof href !== 'string') return false;

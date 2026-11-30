@@ -4,14 +4,14 @@ Welcome to the Gnosis Documentation site! We welcome all contributors.
 
 ## Environments
 
-Prod: [https://www.gnosis.io/docs](https://www.gnosis.io/docs)
-Dev: [https://docs.dev.gnosisdev.com/docs/](https://docs.dev.gnosisdev.com/docs/)
+Prod: [https://docs.gnosis.io](https://docs.gnosis.io)
+Dev: [https://docs.dev.gnosisdev.com/](https://docs.dev.gnosisdev.com/)
 
 ## Git Workflow
 
-- `release` branch: the current state of [www.gnosis.io/docs](https://www.gnosis.io/docs)
+- `release` branch: the current state of [docs.gnosis.io](https://docs.gnosis.io)
 - `main` branch
-- `dev` branch: the current state of [docs.dev.gnosisdev.com/docs](https://docs.dev.gnosisdev.com/docs/)
+- `dev` branch: the current state of [docs.dev.gnosisdev.com](https://docs.dev.gnosisdev.com/)
 - Feature branches: individual contributors issue a PR to `dev` branch
 
 Currently, @zengzengzenghuy and @giacomolicari have push rights to `release` branch.
