@@ -12,6 +12,7 @@ bridge instructions in archived pages have not been maintained and should not be
 
 | Area | Why | Archived |
 | --- | --- | --- |
+| [uRamp](./uRamp/) | The uRamp app is no longer online: uramp.gnosis.io redirects to an archived page on gnosis.io | December 2026 |
 | [Cookbook](./Cookbook/) | Cookbook, a smart contract marketplace, is no longer online | November 2026 |
 | [Tellor](./Tellor/) | Tellor no longer lists Gnosis Chain | November 2026 |
 | [DIA](./DIA/) | DIA has no maintained oracle on Gnosis Chain | November 2026 |

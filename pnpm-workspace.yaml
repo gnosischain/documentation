@@ -3,12 +3,19 @@ minimumReleaseAge: 4320
 trustPolicy: no-downgrade
 
 trustPolicyExclude:
-  - 'semver@6.3.1'
+  # 7.x security backport (GHSA-g84c-rxfj-3j2c) published by hand: only main (8.x) has a
+  # trusted-publishing workflow, see webpack/webpack-dev-middleware#2407. Tarball =
+  # 7.4.5 + the fix, matches tag v7.4.6. Remove with Docusaurus v4.
+  - 'webpack-dev-middleware@7.4.6'
 
 overrides:
   serialize-javascript: '7.1.1'
   tinypool: '2.2.0'
   uuid: '11.1.1'
+  # 8 advisories (GHSA-v36f-rjg3-3v46 ...) fixed only in 0.8.x, but sockjs 0.3.24
+  # (its last release, via webpack-dev-server 5) requires ^0.7.4, i.e. <0.8.0.
+  # Remove with the Docusaurus v4 upgrade: it uses @rspack/dev-server, no sockjs.
+  websocket-driver: '0.8.3'
 
 audit:
   level: high

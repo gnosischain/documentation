@@ -395,6 +395,12 @@ const config = {
             to: "/technicalguides/",
             from: "/technicalguides/Confidential Computing/secret-network",
           },
+          // The uRamp app is no longer online (uramp.gnosis.io redirects to gnosis.io); page
+          // archived to /archives/uRamp
+          {
+            to: "/about/third-parties",
+            from: "/about/uRamp",
+          },
           // The hosting treats a path with a dot as a file, so the old slug only loaded with a
           // trailing slash. The redirect keeps that URL working.
           {
