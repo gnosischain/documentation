@@ -20,4 +20,5 @@ The following third-party bridges allow seamless asset transfers to and from Gno
 | NEAR Intents | Multiple EVM and non-EVM chains (NEAR, Bitcoin, Solana and more) | [Visit](https://app.near-intents.org/) |
 | Jumper   | Multiple EVM Chains, Solana | [Visit](https://jumper.exchange/?fromChain=100) |
 | Bungee | Multiple EVM Chains  | [Visit](https://www.bungee.exchange/) |
+| VeerSwap | Multiple EVM and non-EVM chains (Bitcoin, Ethereum, Solana, Gnosis, and 70+ networks) | [Visit](https://veerswap.com/) |
 | Symbiosis         | Multiple EVM and non-EVM chains   | [Visit](https://app.symbiosis.finance/swap) |
