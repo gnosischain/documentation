@@ -152,3 +152,8 @@ https://gnosis.api.onfinality.io/public
 ## Fastnode
 
 - [Fastnode](https://fastnode.io/)
+- [Fastnode's Docs for Gnosis RPCs](https://docs.fastnode.io/evm-networks/gnosis)
+
+```
+https://public-gno-mainnet.fastnode.io/
+```
