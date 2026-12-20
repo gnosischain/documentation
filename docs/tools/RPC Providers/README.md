@@ -49,6 +49,11 @@ wss://rpc.chiadochain.net/wss
 </TabItem>
 </Tabs>
 
+## node101
+
+- [node101's Gnosis RPC](https://node101.io/en/rpc/gnosis)
+- [Docs](https://node101.io/en/rpc/docs/network/gnosis)
+
 ## Nodies
 
 Requires a paid plan. [Nodies](https://www.nodies.app) Mainnet only: Chiado is not supported.
